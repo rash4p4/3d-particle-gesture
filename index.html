@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Particle Gesture</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">Interactive canvas demo</p>
+        <h1 id="page-title">3D Particle Gesture</h1>
+        <p class="lede">
+          Move your pointer, drag, or use touch gestures to bend a glowing particle field in 3D space.
+        </p>
+      </section>
+      <canvas id="particle-canvas" aria-label="Interactive 3D particle gesture canvas"></canvas>
+      <section class="controls" aria-label="Interaction hints">
+        <span>Move: orbit particles</span>
+        <span>Drag / touch: pull the wave</span>
+        <span>Double click: reset</span>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
