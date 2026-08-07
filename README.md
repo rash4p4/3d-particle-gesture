@@ -1,5 +1,3 @@
-# 3d-particle-gesture
-Follow the trend
 # 3D Particle Gesture
 
 A lightweight, dependency-free web demo that renders a glowing 3D-style particle field on an HTML canvas.
